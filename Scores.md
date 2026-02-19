@@ -1,5 +1,3 @@
-# Scores
-
 The Score resource lets you create, retrieve, list, and delete scores in Langfuse. Scores are used to evaluate and annotate traces, observations, sessions, or dataset runs.
 
 ## Access

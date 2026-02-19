@@ -1,5 +1,3 @@
-# Prompts
-
 The Prompt resource lets you fetch, create, list, and update prompts managed in Langfuse. Both **text** and **chat** prompt types are supported, including template compilation and fallback handling.
 
 ## Access

@@ -1,5 +1,3 @@
-# Ingestion
-
 The Ingestion resource lets you send traces, spans, and generations to Langfuse. Every call sends immediately to the API -- no buffering or flushing required.
 
 ## Access
