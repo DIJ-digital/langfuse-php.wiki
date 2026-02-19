@@ -1,5 +1,3 @@
-# Upgrade Guide: 0.1.4 to 0.2.0
-
 ## 1. Update the `Langfuse` constructor
 
 Environment and label are now set at construction time instead of per-call.
